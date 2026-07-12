@@ -1,0 +1,5 @@
+match_id,bookmaker,market_type,home_odds,draw_odds,away_odds,odds_timestamp,competition,season,match_date
+PL-2026-001,Bet365,1x2,2.10,3.40,3.60,2026-08-15T10:00:00Z,Premier League,2026-2027,2026-08-15
+PL-2026-001,Pinnacle,1x2,2.05,3.45,3.70,2026-08-15T10:05:00Z,Premier League,2026-2027,2026-08-15
+PL-2026-001,William Hill,1x2,2.15,3.30,3.50,2026-08-15T10:10:00Z,Premier League,2026-2027,2026-08-15
+PL-2026-001,market_average,1x2,2.10,3.38,3.60,2026-08-15T10:00:00Z,Premier League,2026-2027,2026-08-15

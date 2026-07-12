@@ -1,0 +1,29 @@
+pandas>=2.1
+numpy>=1.25
+requests>=2.31
+sqlalchemy>=2.0
+python-dateutil>=2.8
+python-dotenv>=1.0
+
+# Phase 2 (API + prediction models)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.5
+scipy>=1.11
+scikit-learn>=1.3
+penaltyblog>=1.11
+
+# Phase 4: Extended data sources (FBref xG, Transfermarkt injuries, ClubElo)
+soccerdata>=1.8
+# Transfermarkt fetcher uses Selenium; only needed if you enable that source.
+# webdriver-manager>=4.0
+
+# Phase 8: auth / billing / reports
+PyJWT>=2.8
+passlib[bcrypt]>=1.7
+httpx>=0.27
+python-multipart>=0.0.9
+email-validator>=2.1
+# PDF export: optional; falls back to HTML when missing.
+# weasyprint>=60.0
+# pillow>=10.0

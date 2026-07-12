@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  /* High-contrast WC26 background tones — True Black Canvas */
+  --bg-canvas: #000000;
+  --bg-card: #0F0F16;
+  --bg-card-elevated: #151522;
+  --border-subtle: rgba(255, 255, 255, 0.05);
+  --border-strong: rgba(255, 255, 255, 0.12);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: theme("colors.ink.300");
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  /* Multi-radial glow: stadium lighting on black canvas */
+  background-image:
+    radial-gradient(
+      ellipse 90% 50% at 50% -10%,
+      rgba(255, 196, 0, 0.10),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 50% 50% at 0% 30%,
+      rgba(21, 214, 200, 0.08),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse 50% 50% at 100% 70%,
+      rgba(229, 9, 95, 0.07),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse 40% 40% at 80% 0%,
+      rgba(123, 255, 31, 0.05),
+      transparent 50%
+    );
+  background-attachment: fixed;
+}
+
+/* Bold geometric overlay — diagonal micro-stripes, extremely subtle */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.018) 0 1px,
+    transparent 1px 18px
+  );
+  mix-blend-mode: screen;
+}
+
+main, header, footer, section, nav {
+  position: relative;
+  z-index: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(255, 196, 0, 0.4);
+  color: #03050A;
+}
+
+/* Custom Scrollbar — bolder, brand-aligned */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #03050A;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #243057, #111728);
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2E3D6B, #1B2440);
+}
+
+/* ============================================================
+ * REUSABLE COMPONENT CLASSES
+ * ============================================================ */
+@layer components {
+  /* Base card — true black canvas, hairline white border */
+  .card {
+    @apply rounded-xl border border-white/8 bg-ink-850/85 backdrop-blur-md shadow-card transition-all duration-300 hover:border-white/18 hover:bg-ink-850 hover:shadow-card-strong;
+  }
+  .card-flat {
+    @apply rounded-xl border border-white/8 bg-ink-850 transition-all duration-300 hover:border-white/15;
+  }
+  .card-elevated {
+    @apply rounded-xl border border-white/10 bg-ink-800 shadow-card-strong transition-all duration-300 hover:border-white/20;
+  }
+  .card-glow-home {
+    @apply card hover:border-accent-home hover:shadow-glow-home hover:scale-[1.01];
+  }
+  .card-glow-draw {
+    @apply card hover:border-accent-draw hover:shadow-glow-draw hover:scale-[1.01];
+  }
+  .card-glow-away {
+    @apply card hover:border-accent-away hover:shadow-glow-away hover:scale-[1.01];
+  }
+  .card-soft {
+    @apply rounded-lg border border-white/6 bg-ink-800/55 hover:border-white/10 transition-colors duration-200;
+  }
+
+  .label {
+    @apply text-[11px] uppercase tracking-[0.18em] text-ink-400 font-semibold;
+  }
+  .stat-num {
+    @apply font-mono tabular-nums;
+  }
+
+  /* Bold display numerals — "26" inspired */
+  .display-num {
+    @apply font-heading font-black tracking-tighter;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50 active:scale-[0.97];
+  }
+  .btn-primary {
+    @apply btn text-ink-950 relative overflow-hidden;
+    background: linear-gradient(135deg, #FFC400 0%, #FF7A1A 50%, #FF1F4D 100%);
+    box-shadow: 0 0 0 1px rgba(255, 196, 0, 0.35) inset, 0 8px 24px rgba(255, 122, 26, 0.25);
+  }
+  .btn-primary:hover {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35) inset, 0 10px 30px rgba(255, 196, 0, 0.45);
+    transform: translateY(-1px);
+  }
+  .btn-ghost {
+    @apply btn border border-white/10 bg-ink-800/40 text-ink-200 backdrop-blur-sm hover:bg-ink-700/55 hover:text-ink-100 hover:border-white/20;
+  }
+  .btn-outline-brand {
+    @apply btn border-2 border-brand text-brand bg-transparent hover:bg-brand hover:text-ink-950;
+  }
+
+  /* Inputs */
+  .input {
+    @apply w-full rounded-lg border border-white/10 bg-ink-925/80 px-3.5 py-2.5 text-sm text-ink-200 placeholder-ink-500 transition-all duration-200 focus:border-accent-home focus:bg-ink-900 focus:outline-none focus:ring-1 focus:ring-accent-home focus:shadow-glow-home;
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-bold tracking-[0.12em] uppercase;
+  }
+  .badge-brand {
+    @apply badge bg-brand/15 text-brand border border-brand/30;
+  }
+  .badge-glow {
+    @apply badge bg-brand/15 text-brand border border-brand/40 shadow-[0_0_14px_rgba(255,196,0,0.25)];
+  }
+  .badge-mia {
+    @apply badge bg-c26-mia/15 text-c26-mia-glow border border-c26-mia/30;
+  }
+  .badge-lax {
+    @apply badge bg-c26-lax/15 text-c26-lax-glow border border-c26-lax/30;
+  }
+  .badge-mex {
+    @apply badge bg-c26-mex/15 text-c26-mex-glow border border-c26-mex/30;
+  }
+  .badge-dal {
+    @apply badge bg-c26-dal/15 text-c26-dal-glow border border-c26-dal/30;
+  }
+
+  /* Tables */
+  .table-th {
+    @apply px-4 py-3 text-left text-[11px] font-bold uppercase tracking-[0.14em] text-ink-400 border-b border-white/8 bg-ink-900/70;
+  }
+  .table-td {
+    @apply px-4 py-3 text-sm text-ink-300 border-b border-white/5;
+  }
+
+  /* Stadium top-glow accent line on hero panels */
+  .stadium-glow {
+    position: relative;
+  }
+  .stadium-glow::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 15%;
+    width: 70%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 196, 0, 0.55), transparent);
+  }
+
+  /* WC26 inspired — chunky offset corner block */
+  .corner-block {
+    position: relative;
+  }
+  .corner-block::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 28px;
+    height: 28px;
+    background:
+      linear-gradient(135deg, transparent 50%, currentColor 50%);
+    opacity: 0.7;
+  }
+
+  /* Shimmering text (brand gold) */
+  .text-shine {
+    background: linear-gradient(
+      90deg,
+      #FFC400 0%,
+      #FFFFFF 50%,
+      #FFC400 100%
+    );
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 3s linear infinite;
+  }
+
+  /* Marquee track for announcements */
+  .marquee-track {
+    @apply flex shrink-0 gap-12 whitespace-nowrap;
+    animation: marquee 38s linear infinite;
+  }
+
+  /* Pill chip used for tool / category tags */
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-white/10 bg-ink-800/60 px-2.5 py-1 text-[11px] font-medium text-ink-300 transition-colors hover:border-brand/50 hover:text-brand;
+  }
+}

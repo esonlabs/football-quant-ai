@@ -1,0 +1,4 @@
+team,player_name,injury_type,injury_reason,status,severity,expected_return_date,is_key_player,match_date,competition,season
+Arsenal,Bukayo Saka,Hamstring,Muscle strain,out,medium,2026-09-01,1,,Premier League,2026-2027
+Arsenal,Declan Rice,Knock,Minor knock,doubtful,low,2026-07-15,0,,Premier League,2026-2027
+Chelsea,Cole Palmer,Suspended,Accumulated yellow cards,suspended,medium,2026-07-10,1,,Premier League,2026-2027

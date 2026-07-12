@@ -1,0 +1,13 @@
+match_id,team,player_name,position,shirt_number,is_starting,is_substitute,formation,competition,season,match_date
+PL-2026-001,Arsenal,David Raya,GK,22,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Ben White,DF,4,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,William Saliba,DF,2,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Gabriel,DF,6,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Oleksandr Zinchenko,DF,35,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Declan Rice,MF,41,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Martin Ødegaard,MF,8,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Kai Havertz,MF,29,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Bukayo Saka,FW,7,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Gabriel Jesus,FW,9,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Gabriel Martinelli,FW,11,1,0,4-3-3,Premier League,2026-2027,2026-08-15
+PL-2026-001,Arsenal,Aaron Ramsdale,GK,1,0,1,4-3-3,Premier League,2026-2027,2026-08-15

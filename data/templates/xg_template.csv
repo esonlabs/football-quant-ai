@@ -1,0 +1,3 @@
+match_id,home_team,away_team,home_xg,away_xg,home_np_xg,away_np_xg,competition,season,match_date
+PL-2026-001,Arsenal,Chelsea,1.85,1.42,1.65,1.30,Premier League,2026-2027,2026-08-15
+PL-2026-002,Liverpool,Manchester City,2.10,1.95,1.80,1.70,Premier League,2026-2027,2026-08-16

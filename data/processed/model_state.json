@@ -1,0 +1,2025 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-11T23:45:20Z",
+  "source": {
+    "db": "F:\\Web\\足球量化AI\\football-quant-ai\\data\\football_quant_ai.sqlite",
+    "method": "temperatures from backtest_predictions (previous validated values preserved when no new samples); ELOs rebuilt from elo_history"
+  },
+  "ensemble_weights": {
+    "elo": 0.3,
+    "poisson": 0.35,
+    "dixon_coles": 0.35
+  },
+  "feature_adjust_max_shift": 0.06,
+  "supported_models": [
+    "elo",
+    "poisson",
+    "dixon_coles",
+    "ensemble",
+    "adaptive_ensemble",
+    "feature_adjusted_ensemble"
+  ],
+  "temperatures": {
+    "elo": {
+      "Premier League": {
+        "temperature": 1.3375,
+        "n_samples": 3220,
+        "log_loss_before": 0.9831,
+        "log_loss_after": 0.9831,
+        "improvement": -0.0001,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "La Liga": {
+        "temperature": 1.45,
+        "n_samples": 3220,
+        "log_loss_before": 0.9894,
+        "log_loss_after": 0.9874,
+        "improvement": 0.002,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Serie A": {
+        "temperature": 1.425,
+        "n_samples": 3220,
+        "log_loss_before": 0.9995,
+        "log_loss_after": 1.002,
+        "improvement": -0.0025,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Bundesliga": {
+        "temperature": 1.3875,
+        "n_samples": 2554,
+        "log_loss_before": 0.999,
+        "log_loss_after": 0.9993,
+        "improvement": -0.0003,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Ligue 1": {
+        "temperature": 1.55,
+        "n_samples": 2896,
+        "log_loss_before": 0.9987,
+        "log_loss_after": 0.9981,
+        "improvement": 0.0006,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      }
+    },
+    "poisson": {
+      "Premier League": {
+        "temperature": 1.3375,
+        "n_samples": 3220,
+        "log_loss_before": 1.01,
+        "log_loss_after": 1.0154,
+        "improvement": -0.0054,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "La Liga": {
+        "temperature": 1.4375,
+        "n_samples": 3220,
+        "log_loss_before": 0.99,
+        "log_loss_after": 0.9871,
+        "improvement": 0.0029,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Serie A": {
+        "temperature": 1.3,
+        "n_samples": 3220,
+        "log_loss_before": 0.9986,
+        "log_loss_after": 1.0011,
+        "improvement": -0.0026,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Bundesliga": {
+        "temperature": 1.4875,
+        "n_samples": 2554,
+        "log_loss_before": 1.0047,
+        "log_loss_after": 1.0052,
+        "improvement": -0.0004,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Ligue 1": {
+        "temperature": 1.575,
+        "n_samples": 2896,
+        "log_loss_before": 1.0063,
+        "log_loss_after": 1.0067,
+        "improvement": -0.0005,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      }
+    },
+    "dixon_coles": {
+      "Premier League": {
+        "temperature": 1.7375,
+        "n_samples": 3220,
+        "log_loss_before": 1.0106,
+        "log_loss_after": 1.0082,
+        "improvement": 0.0023,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "La Liga": {
+        "temperature": 1.8375,
+        "n_samples": 3220,
+        "log_loss_before": 0.99,
+        "log_loss_after": 0.9906,
+        "improvement": -0.0005,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Serie A": {
+        "temperature": 1.8125,
+        "n_samples": 3220,
+        "log_loss_before": 0.9902,
+        "log_loss_after": 0.9921,
+        "improvement": -0.002,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Bundesliga": {
+        "temperature": 1.9,
+        "n_samples": 2554,
+        "log_loss_before": 0.9993,
+        "log_loss_after": 1.0003,
+        "improvement": -0.001,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Ligue 1": {
+        "temperature": 1.975,
+        "n_samples": 2896,
+        "log_loss_before": 1.0032,
+        "log_loss_after": 1.0061,
+        "improvement": -0.0029,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      }
+    },
+    "ensemble": {
+      "Premier League": {
+        "temperature": 1.4,
+        "n_samples": 5000,
+        "log_loss_before": 0.9718,
+        "log_loss_after": 0.9701,
+        "improvement": 0.0017,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "La Liga": {
+        "temperature": 1.4625,
+        "n_samples": 5000,
+        "log_loss_before": 0.9923,
+        "log_loss_after": 0.9913,
+        "improvement": 0.001,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Serie A": {
+        "temperature": 1.375,
+        "n_samples": 5000,
+        "log_loss_before": 0.9967,
+        "log_loss_after": 0.9993,
+        "improvement": -0.0026,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Bundesliga": {
+        "temperature": 1.45,
+        "n_samples": 5000,
+        "log_loss_before": 0.9952,
+        "log_loss_after": 0.995,
+        "improvement": 0.0002,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Ligue 1": {
+        "temperature": 1.625,
+        "n_samples": 5000,
+        "log_loss_before": 1.0041,
+        "log_loss_after": 1.0046,
+        "improvement": -0.0005,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      }
+    },
+    "adaptive_ensemble": {
+      "Premier League": {
+        "temperature": 1.0,
+        "n_samples": 0,
+        "log_loss_after": null,
+        "note": "样本不足,使用 T=1.0 (无校准)"
+      },
+      "La Liga": {
+        "temperature": 1.0,
+        "n_samples": 0,
+        "log_loss_after": null,
+        "note": "样本不足,使用 T=1.0 (无校准)"
+      },
+      "Serie A": {
+        "temperature": 1.0,
+        "n_samples": 0,
+        "log_loss_after": null,
+        "note": "样本不足,使用 T=1.0 (无校准)"
+      },
+      "Bundesliga": {
+        "temperature": 1.0,
+        "n_samples": 0,
+        "log_loss_after": null,
+        "note": "样本不足,使用 T=1.0 (无校准)"
+      },
+      "Ligue 1": {
+        "temperature": 1.0,
+        "n_samples": 0,
+        "log_loss_after": null,
+        "note": "样本不足,使用 T=1.0 (无校准)"
+      }
+    },
+    "feature_adjusted_ensemble": {
+      "Premier League": {
+        "temperature": 1.675,
+        "n_samples": 5000,
+        "log_loss_before": 1.0102,
+        "log_loss_after": 1.0103,
+        "improvement": -0.0001,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "La Liga": {
+        "temperature": 1.7875,
+        "n_samples": 5000,
+        "log_loss_before": 1.0148,
+        "log_loss_after": 1.0148,
+        "improvement": 0.0,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Serie A": {
+        "temperature": 1.675,
+        "n_samples": 5000,
+        "log_loss_before": 0.9997,
+        "log_loss_after": 0.9987,
+        "improvement": 0.001,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Bundesliga": {
+        "temperature": 1.8375,
+        "n_samples": 5000,
+        "log_loss_before": 1.0074,
+        "log_loss_after": 1.0078,
+        "improvement": -0.0003,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      },
+      "Ligue 1": {
+        "temperature": 1.8625,
+        "n_samples": 5000,
+        "log_loss_before": 1.0396,
+        "log_loss_after": 1.0369,
+        "improvement": 0.0027,
+        "note": "本次无新回测样本，继承上一版已验证校准参数"
+      }
+    }
+  },
+  "elos": {
+    "Bundesliga": {
+      "Aachen": {
+        "elo": 1404.46,
+        "decay_elo": 1404.46,
+        "as_of": "2007-05-19"
+      },
+      "Augsburg": {
+        "elo": 1499.53,
+        "decay_elo": 1499.53,
+        "as_of": "2026-05-16"
+      },
+      "Bayer Leverkusen": {
+        "elo": 1565.67,
+        "decay_elo": 1565.67,
+        "as_of": "2026-05-16"
+      },
+      "Bayern Munich": {
+        "elo": 1724.81,
+        "decay_elo": 1724.81,
+        "as_of": "2026-05-16"
+      },
+      "Bielefeld": {
+        "elo": 1397.1,
+        "decay_elo": 1397.1,
+        "as_of": "2022-05-14"
+      },
+      "Bochum": {
+        "elo": 1388.92,
+        "decay_elo": 1388.92,
+        "as_of": "2025-05-17"
+      },
+      "Borussia Dortmund": {
+        "elo": 1633.07,
+        "decay_elo": 1633.07,
+        "as_of": "2026-05-16"
+      },
+      "Borussia Monchengladbach": {
+        "elo": 1476.43,
+        "decay_elo": 1476.43,
+        "as_of": "2026-05-16"
+      },
+      "Braunschweig": {
+        "elo": 1380.06,
+        "decay_elo": 1380.06,
+        "as_of": "2014-05-10"
+      },
+      "Cottbus": {
+        "elo": 1409.73,
+        "decay_elo": 1409.73,
+        "as_of": "2009-05-23"
+      },
+      "Darmstadt": {
+        "elo": 1316.06,
+        "decay_elo": 1316.06,
+        "as_of": "2024-05-18"
+      },
+      "Dresden": {
+        "elo": 1341.17,
+        "decay_elo": 1341.17,
+        "as_of": "1995-06-17"
+      },
+      "Duisburg": {
+        "elo": 1396.13,
+        "decay_elo": 1396.13,
+        "as_of": "2008-05-17"
+      },
+      "Dusseldorf": {
+        "elo": 1399.58,
+        "decay_elo": 1399.58,
+        "as_of": "1997-05-31"
+      },
+      "Ein Frankfurt": {
+        "elo": 1469.33,
+        "decay_elo": 1469.33,
+        "as_of": "2026-05-16"
+      },
+      "FC Koln": {
+        "elo": 1406.35,
+        "decay_elo": 1406.35,
+        "as_of": "2026-05-16"
+      },
+      "Fortuna Dusseldorf": {
+        "elo": 1425.29,
+        "decay_elo": 1425.29,
+        "as_of": "2020-06-27"
+      },
+      "Freiburg": {
+        "elo": 1502.94,
+        "decay_elo": 1502.94,
+        "as_of": "2026-05-16"
+      },
+      "Greuther Furth": {
+        "elo": 1360.04,
+        "decay_elo": 1360.04,
+        "as_of": "2022-05-14"
+      },
+      "Hamburger SV": {
+        "elo": 1469.15,
+        "decay_elo": 1469.15,
+        "as_of": "2026-05-16"
+      },
+      "Hannover 96": {
+        "elo": 1342.28,
+        "decay_elo": 1342.28,
+        "as_of": "2019-05-18"
+      },
+      "Hansa Rostock": {
+        "elo": 1395.66,
+        "decay_elo": 1395.66,
+        "as_of": "2008-05-17"
+      },
+      "Heidenheim": {
+        "elo": 1402.96,
+        "decay_elo": 1402.96,
+        "as_of": "2026-05-16"
+      },
+      "Hertha Berlin": {
+        "elo": 1400.76,
+        "decay_elo": 1400.76,
+        "as_of": "2023-05-27"
+      },
+      "Hoffenheim": {
+        "elo": 1559.74,
+        "decay_elo": 1559.74,
+        "as_of": "2026-05-16"
+      },
+      "Holstein Kiel": {
+        "elo": 1396.19,
+        "decay_elo": 1396.19,
+        "as_of": "2025-05-17"
+      },
+      "Ingolstadt": {
+        "elo": 1436.91,
+        "decay_elo": 1436.91,
+        "as_of": "2017-05-20"
+      },
+      "Kaiserslautern": {
+        "elo": 1350.08,
+        "decay_elo": 1350.08,
+        "as_of": "2012-05-05"
+      },
+      "Karlsruhe": {
+        "elo": 1411.92,
+        "decay_elo": 1411.92,
+        "as_of": "2009-05-23"
+      },
+      "Leipzig": {
+        "elo": 1333.93,
+        "decay_elo": 1333.93,
+        "as_of": "1994-05-07"
+      },
+      "Mainz": {
+        "elo": 1501.29,
+        "decay_elo": 1501.29,
+        "as_of": "2026-05-16"
+      },
+      "Munich 1860": {
+        "elo": 1518.96,
+        "decay_elo": 1518.96,
+        "as_of": "2002-05-04"
+      },
+      "Nurnberg": {
+        "elo": 1337.02,
+        "decay_elo": 1337.02,
+        "as_of": "2019-05-18"
+      },
+      "Paderborn": {
+        "elo": 1342.88,
+        "decay_elo": 1342.88,
+        "as_of": "2020-06-27"
+      },
+      "RB Leipzig": {
+        "elo": 1585.74,
+        "decay_elo": 1585.74,
+        "as_of": "2026-05-16"
+      },
+      "Schalke 04": {
+        "elo": 1445.78,
+        "decay_elo": 1445.78,
+        "as_of": "2023-05-27"
+      },
+      "St Pauli": {
+        "elo": 1362.02,
+        "decay_elo": 1362.02,
+        "as_of": "2026-05-16"
+      },
+      "Uerdingen": {
+        "elo": 1384.99,
+        "decay_elo": 1384.99,
+        "as_of": "1996-05-18"
+      },
+      "Ulm": {
+        "elo": 1431.0,
+        "decay_elo": 1431.0,
+        "as_of": "2000-05-20"
+      },
+      "Union Berlin": {
+        "elo": 1447.81,
+        "decay_elo": 1447.81,
+        "as_of": "2026-05-16"
+      },
+      "Unterhaching": {
+        "elo": 1441.31,
+        "decay_elo": 1441.31,
+        "as_of": "2001-05-19"
+      },
+      "VfB Stuttgart": {
+        "elo": 1588.78,
+        "decay_elo": 1588.78,
+        "as_of": "2026-05-16"
+      },
+      "VfL Wolfsburg": {
+        "elo": 1402.24,
+        "decay_elo": 1402.24,
+        "as_of": "2026-05-16"
+      },
+      "Wattenscheid": {
+        "elo": 1418.13,
+        "decay_elo": 1418.13,
+        "as_of": "1994-05-07"
+      },
+      "Werder Bremen": {
+        "elo": 1402.15,
+        "decay_elo": 1402.15,
+        "as_of": "2026-05-16"
+      }
+    },
+    "La Liga": {
+      "Alaves": {
+        "elo": 1469.57,
+        "decay_elo": 1469.57,
+        "as_of": "2026-05-23"
+      },
+      "Albacete": {
+        "elo": 1499.81,
+        "decay_elo": 1499.81,
+        "as_of": "2004-05-23"
+      },
+      "Almeria": {
+        "elo": 1376.01,
+        "decay_elo": 1376.01,
+        "as_of": "2024-05-25"
+      },
+      "Athletic Club": {
+        "elo": 1436.54,
+        "decay_elo": 1436.54,
+        "as_of": "2026-05-23"
+      },
+      "Atletico Madrid": {
+        "elo": 1551.62,
+        "decay_elo": 1551.62,
+        "as_of": "2026-05-24"
+      },
+      "Barcelona": {
+        "elo": 1698.75,
+        "decay_elo": 1698.75,
+        "as_of": "2026-05-23"
+      },
+      "Betis": {
+        "elo": 1559.63,
+        "decay_elo": 1559.63,
+        "as_of": "2026-05-23"
+      },
+      "Cadiz": {
+        "elo": 1416.21,
+        "decay_elo": 1416.21,
+        "as_of": "2024-05-25"
+      },
+      "Celta": {
+        "elo": 1513.68,
+        "decay_elo": 1513.68,
+        "as_of": "2026-05-23"
+      },
+      "Compostela": {
+        "elo": 1483.78,
+        "decay_elo": 1483.78,
+        "as_of": "1998-05-15"
+      },
+      "Cordoba": {
+        "elo": 1296.53,
+        "decay_elo": 1296.53,
+        "as_of": "2015-05-23"
+      },
+      "Deportivo La Coruna": {
+        "elo": 1384.66,
+        "decay_elo": 1384.66,
+        "as_of": "2018-05-20"
+      },
+      "Eibar": {
+        "elo": 1376.64,
+        "decay_elo": 1376.64,
+        "as_of": "2021-05-22"
+      },
+      "Elche": {
+        "elo": 1461.76,
+        "decay_elo": 1461.76,
+        "as_of": "2026-05-23"
+      },
+      "Espanyol": {
+        "elo": 1436.97,
+        "decay_elo": 1436.97,
+        "as_of": "2026-05-23"
+      },
+      "Extremadura": {
+        "elo": 1461.14,
+        "decay_elo": 1461.14,
+        "as_of": "1999-06-20"
+      },
+      "Getafe": {
+        "elo": 1494.41,
+        "decay_elo": 1494.41,
+        "as_of": "2026-05-23"
+      },
+      "Gimnastic": {
+        "elo": 1377.76,
+        "decay_elo": 1377.76,
+        "as_of": "2007-06-17"
+      },
+      "Girona": {
+        "elo": 1449.97,
+        "decay_elo": 1449.97,
+        "as_of": "2026-05-23"
+      },
+      "Granada": {
+        "elo": 1328.57,
+        "decay_elo": 1328.57,
+        "as_of": "2024-05-24"
+      },
+      "Hercules": {
+        "elo": 1386.79,
+        "decay_elo": 1386.79,
+        "as_of": "2011-05-21"
+      },
+      "Huesca": {
+        "elo": 1419.94,
+        "decay_elo": 1419.94,
+        "as_of": "2021-05-22"
+      },
+      "Las Palmas": {
+        "elo": 1365.28,
+        "decay_elo": 1365.28,
+        "as_of": "2025-05-24"
+      },
+      "Leganes": {
+        "elo": 1451.31,
+        "decay_elo": 1451.31,
+        "as_of": "2025-05-24"
+      },
+      "Lerida": {
+        "elo": 1431.12,
+        "decay_elo": 1431.12,
+        "as_of": "1994-05-15"
+      },
+      "Levante": {
+        "elo": 1482.11,
+        "decay_elo": 1482.11,
+        "as_of": "2026-05-23"
+      },
+      "Logrones": {
+        "elo": 1346.36,
+        "decay_elo": 1346.36,
+        "as_of": "1997-06-22"
+      },
+      "Malaga": {
+        "elo": 1314.91,
+        "decay_elo": 1314.91,
+        "as_of": "2018-05-19"
+      },
+      "Mallorca": {
+        "elo": 1456.27,
+        "decay_elo": 1456.27,
+        "as_of": "2026-05-23"
+      },
+      "Merida": {
+        "elo": 1438.7,
+        "decay_elo": 1438.7,
+        "as_of": "1998-05-15"
+      },
+      "Murcia": {
+        "elo": 1345.82,
+        "decay_elo": 1345.82,
+        "as_of": "2008-05-17"
+      },
+      "Numancia": {
+        "elo": 1391.12,
+        "decay_elo": 1391.12,
+        "as_of": "2009-05-31"
+      },
+      "Osasuna": {
+        "elo": 1421.17,
+        "decay_elo": 1421.17,
+        "as_of": "2026-05-23"
+      },
+      "Oviedo": {
+        "elo": 1380.99,
+        "decay_elo": 1380.99,
+        "as_of": "2026-05-23"
+      },
+      "Rayo Vallecano": {
+        "elo": 1527.95,
+        "decay_elo": 1527.95,
+        "as_of": "2026-05-23"
+      },
+      "Real Madrid": {
+        "elo": 1653.68,
+        "decay_elo": 1653.68,
+        "as_of": "2026-05-23"
+      },
+      "Recreativo": {
+        "elo": 1372.08,
+        "decay_elo": 1372.08,
+        "as_of": "2009-05-31"
+      },
+      "Salamanca": {
+        "elo": 1329.74,
+        "decay_elo": 1329.74,
+        "as_of": "1999-06-19"
+      },
+      "Santander": {
+        "elo": 1347.38,
+        "decay_elo": 1347.38,
+        "as_of": "2012-05-13"
+      },
+      "Sevilla": {
+        "elo": 1447.92,
+        "decay_elo": 1447.92,
+        "as_of": "2026-05-23"
+      },
+      "Sociedad": {
+        "elo": 1466.48,
+        "decay_elo": 1466.48,
+        "as_of": "2026-05-23"
+      },
+      "Sp Gijon": {
+        "elo": 1403.64,
+        "decay_elo": 1403.64,
+        "as_of": "2017-05-20"
+      },
+      "Tenerife": {
+        "elo": 1424.7,
+        "decay_elo": 1424.7,
+        "as_of": "2010-05-16"
+      },
+      "Valencia": {
+        "elo": 1519.96,
+        "decay_elo": 1519.96,
+        "as_of": "2026-05-23"
+      },
+      "Valladolid": {
+        "elo": 1257.49,
+        "decay_elo": 1257.49,
+        "as_of": "2025-05-24"
+      },
+      "Villareal": {
+        "elo": 1400.08,
+        "decay_elo": 1400.08,
+        "as_of": "1999-06-20"
+      },
+      "Villarreal": {
+        "elo": 1570.58,
+        "decay_elo": 1570.58,
+        "as_of": "2026-05-24"
+      },
+      "Xerez": {
+        "elo": 1447.65,
+        "decay_elo": 1447.65,
+        "as_of": "2010-05-16"
+      },
+      "Zaragoza": {
+        "elo": 1377.83,
+        "decay_elo": 1377.83,
+        "as_of": "2013-06-01"
+      }
+    },
+    "Ligue 1": {
+      "AS Monaco": {
+        "elo": 1538.43,
+        "decay_elo": 1538.43,
+        "as_of": "2026-05-17"
+      },
+      "Ajaccio": {
+        "elo": 1341.88,
+        "decay_elo": 1341.88,
+        "as_of": "2023-06-03"
+      },
+      "Ajaccio GFCO": {
+        "elo": 1419.1,
+        "decay_elo": 1419.1,
+        "as_of": "2016-05-14"
+      },
+      "Amiens": {
+        "elo": 1416.24,
+        "decay_elo": 1416.24,
+        "as_of": "2020-03-06"
+      },
+      "Angers": {
+        "elo": 1419.38,
+        "decay_elo": 1419.38,
+        "as_of": "2026-05-17"
+      },
+      "Arles": {
+        "elo": 1354.78,
+        "decay_elo": 1354.78,
+        "as_of": "2011-05-29"
+      },
+      "Auxerre": {
+        "elo": 1475.52,
+        "decay_elo": 1475.52,
+        "as_of": "2026-05-17"
+      },
+      "Bastia": {
+        "elo": 1407.53,
+        "decay_elo": 1407.53,
+        "as_of": "2017-05-20"
+      },
+      "Bordeaux": {
+        "elo": 1390.78,
+        "decay_elo": 1390.78,
+        "as_of": "2022-05-21"
+      },
+      "Boulogne": {
+        "elo": 1394.31,
+        "decay_elo": 1394.31,
+        "as_of": "2010-05-15"
+      },
+      "Brest": {
+        "elo": 1443.15,
+        "decay_elo": 1443.15,
+        "as_of": "2026-05-17"
+      },
+      "Caen": {
+        "elo": 1398.81,
+        "decay_elo": 1398.81,
+        "as_of": "2019-05-24"
+      },
+      "Cannes": {
+        "elo": 1391.68,
+        "decay_elo": 1391.68,
+        "as_of": "1998-05-09"
+      },
+      "Chateauroux": {
+        "elo": 1401.33,
+        "decay_elo": 1401.33,
+        "as_of": "1998-05-09"
+      },
+      "Clermont": {
+        "elo": 1383.53,
+        "decay_elo": 1383.53,
+        "as_of": "2024-05-19"
+      },
+      "Dijon": {
+        "elo": 1323.41,
+        "decay_elo": 1323.41,
+        "as_of": "2021-05-23"
+      },
+      "Evian Thonon Gaillard": {
+        "elo": 1388.32,
+        "decay_elo": 1388.32,
+        "as_of": "2015-05-23"
+      },
+      "Grenoble": {
+        "elo": 1372.54,
+        "decay_elo": 1372.54,
+        "as_of": "2010-05-15"
+      },
+      "Gueugnon": {
+        "elo": 1473.66,
+        "decay_elo": 1473.66,
+        "as_of": "1996-05-18"
+      },
+      "Guingamp": {
+        "elo": 1380.76,
+        "decay_elo": 1380.76,
+        "as_of": "2019-05-24"
+      },
+      "Istres": {
+        "elo": 1418.88,
+        "decay_elo": 1418.88,
+        "as_of": "2005-05-28"
+      },
+      "Le Havre": {
+        "elo": 1450.63,
+        "decay_elo": 1450.63,
+        "as_of": "2026-05-17"
+      },
+      "Le Mans": {
+        "elo": 1407.94,
+        "decay_elo": 1407.94,
+        "as_of": "2010-05-15"
+      },
+      "Lens": {
+        "elo": 1603.02,
+        "decay_elo": 1603.02,
+        "as_of": "2026-05-17"
+      },
+      "Lille": {
+        "elo": 1588.04,
+        "decay_elo": 1588.04,
+        "as_of": "2026-05-17"
+      },
+      "Lorient": {
+        "elo": 1498.25,
+        "decay_elo": 1498.25,
+        "as_of": "2026-05-17"
+      },
+      "Martigues": {
+        "elo": 1417.47,
+        "decay_elo": 1417.47,
+        "as_of": "1996-05-18"
+      },
+      "Metz": {
+        "elo": 1323.25,
+        "decay_elo": 1323.25,
+        "as_of": "2026-05-17"
+      },
+      "Montpellier": {
+        "elo": 1293.77,
+        "decay_elo": 1293.77,
+        "as_of": "2025-05-17"
+      },
+      "Nancy": {
+        "elo": 1388.8,
+        "decay_elo": 1388.8,
+        "as_of": "2017-05-20"
+      },
+      "Nantes": {
+        "elo": 1373.11,
+        "decay_elo": 1373.11,
+        "as_of": "2026-05-08"
+      },
+      "Nimes": {
+        "elo": 1419.68,
+        "decay_elo": 1419.68,
+        "as_of": "2021-05-23"
+      },
+      "OGC Nice": {
+        "elo": 1417.96,
+        "decay_elo": 1417.96,
+        "as_of": "2026-05-17"
+      },
+      "Olympique Lyonnais": {
+        "elo": 1552.55,
+        "decay_elo": 1552.55,
+        "as_of": "2026-05-17"
+      },
+      "Olympique Marseille": {
+        "elo": 1540.82,
+        "decay_elo": 1540.82,
+        "as_of": "2026-05-17"
+      },
+      "Paris FC": {
+        "elo": 1526.76,
+        "decay_elo": 1526.76,
+        "as_of": "2026-05-17"
+      },
+      "Paris Saint-Germain": {
+        "elo": 1635.46,
+        "decay_elo": 1635.46,
+        "as_of": "2026-05-17"
+      },
+      "Reims": {
+        "elo": 1399.4,
+        "decay_elo": 1399.4,
+        "as_of": "2025-05-17"
+      },
+      "Rennes": {
+        "elo": 1571.38,
+        "decay_elo": 1571.38,
+        "as_of": "2026-05-17"
+      },
+      "Saint-Etienne": {
+        "elo": 1408.63,
+        "decay_elo": 1408.63,
+        "as_of": "2025-05-17"
+      },
+      "Sedan": {
+        "elo": 1434.18,
+        "decay_elo": 1434.18,
+        "as_of": "2007-05-26"
+      },
+      "Sochaux": {
+        "elo": 1485.35,
+        "decay_elo": 1485.35,
+        "as_of": "2014-05-17"
+      },
+      "Strasbourg": {
+        "elo": 1539.47,
+        "decay_elo": 1539.47,
+        "as_of": "2026-05-17"
+      },
+      "Toulouse": {
+        "elo": 1502.83,
+        "decay_elo": 1502.83,
+        "as_of": "2026-05-10"
+      },
+      "Troyes": {
+        "elo": 1329.77,
+        "decay_elo": 1329.77,
+        "as_of": "2023-06-03"
+      },
+      "Valenciennes": {
+        "elo": 1358.14,
+        "decay_elo": 1358.14,
+        "as_of": "2014-05-17"
+      }
+    },
+    "Premier League": {
+      "Arsenal": {
+        "elo": 1665.77,
+        "decay_elo": 1665.77,
+        "as_of": "2026-05-24"
+      },
+      "Aston Villa": {
+        "elo": 1545.42,
+        "decay_elo": 1545.42,
+        "as_of": "2026-05-24"
+      },
+      "Barnsley": {
+        "elo": 1406.14,
+        "decay_elo": 1406.14,
+        "as_of": "1998-05-10"
+      },
+      "Birmingham": {
+        "elo": 1421.22,
+        "decay_elo": 1421.22,
+        "as_of": "2011-05-22"
+      },
+      "Blackburn": {
+        "elo": 1372.33,
+        "decay_elo": 1372.33,
+        "as_of": "2012-05-13"
+      },
+      "Blackpool": {
+        "elo": 1412.13,
+        "decay_elo": 1412.13,
+        "as_of": "2011-05-22"
+      },
+      "Bolton": {
+        "elo": 1421.23,
+        "decay_elo": 1421.23,
+        "as_of": "2012-05-13"
+      },
+      "Bournemouth": {
+        "elo": 1578.16,
+        "decay_elo": 1578.16,
+        "as_of": "2026-05-24"
+      },
+      "Bradford": {
+        "elo": 1368.64,
+        "decay_elo": 1368.64,
+        "as_of": "2001-05-19"
+      },
+      "Brentford": {
+        "elo": 1508.46,
+        "decay_elo": 1508.46,
+        "as_of": "2026-05-24"
+      },
+      "Brighton": {
+        "elo": 1499.55,
+        "decay_elo": 1499.55,
+        "as_of": "2026-05-24"
+      },
+      "Burnley": {
+        "elo": 1332.4,
+        "decay_elo": 1332.4,
+        "as_of": "2026-05-24"
+      },
+      "Cardiff": {
+        "elo": 1398.21,
+        "decay_elo": 1398.21,
+        "as_of": "2019-05-12"
+      },
+      "Charlton": {
+        "elo": 1421.91,
+        "decay_elo": 1421.91,
+        "as_of": "2007-05-13"
+      },
+      "Chelsea": {
+        "elo": 1466.66,
+        "decay_elo": 1466.66,
+        "as_of": "2026-05-24"
+      },
+      "Coventry": {
+        "elo": 1408.94,
+        "decay_elo": 1408.94,
+        "as_of": "2001-05-19"
+      },
+      "Crystal Palace": {
+        "elo": 1448.2,
+        "decay_elo": 1448.2,
+        "as_of": "2026-05-24"
+      },
+      "Derby": {
+        "elo": 1254.15,
+        "decay_elo": 1254.15,
+        "as_of": "2008-05-11"
+      },
+      "Everton": {
+        "elo": 1463.7,
+        "decay_elo": 1463.7,
+        "as_of": "2026-05-24"
+      },
+      "Fulham": {
+        "elo": 1490.86,
+        "decay_elo": 1490.86,
+        "as_of": "2026-05-24"
+      },
+      "Huddersfield": {
+        "elo": 1288.87,
+        "decay_elo": 1288.87,
+        "as_of": "2019-05-12"
+      },
+      "Hull": {
+        "elo": 1397.84,
+        "decay_elo": 1397.84,
+        "as_of": "2017-05-21"
+      },
+      "Ipswich": {
+        "elo": 1321.05,
+        "decay_elo": 1321.05,
+        "as_of": "2025-05-25"
+      },
+      "Leeds": {
+        "elo": 1509.22,
+        "decay_elo": 1509.22,
+        "as_of": "2026-05-24"
+      },
+      "Leicester": {
+        "elo": 1340.93,
+        "decay_elo": 1340.93,
+        "as_of": "2025-05-25"
+      },
+      "Liverpool": {
+        "elo": 1518.72,
+        "decay_elo": 1518.72,
+        "as_of": "2026-05-24"
+      },
+      "Luton": {
+        "elo": 1345.69,
+        "decay_elo": 1345.69,
+        "as_of": "2024-05-19"
+      },
+      "Man City": {
+        "elo": 1635.26,
+        "decay_elo": 1635.26,
+        "as_of": "2026-05-24"
+      },
+      "Manchester United": {
+        "elo": 1625.91,
+        "decay_elo": 1625.91,
+        "as_of": "2026-05-24"
+      },
+      "Middlesbrough": {
+        "elo": 1358.99,
+        "decay_elo": 1358.99,
+        "as_of": "2017-05-21"
+      },
+      "Newcastle United": {
+        "elo": 1470.74,
+        "decay_elo": 1470.74,
+        "as_of": "2026-05-24"
+      },
+      "Norwich": {
+        "elo": 1323.16,
+        "decay_elo": 1323.16,
+        "as_of": "2022-05-22"
+      },
+      "Nottingham Forest": {
+        "elo": 1486.38,
+        "decay_elo": 1486.38,
+        "as_of": "2026-05-24"
+      },
+      "Oldham": {
+        "elo": 1425.85,
+        "decay_elo": 1425.85,
+        "as_of": "1994-05-07"
+      },
+      "Portsmouth": {
+        "elo": 1383.93,
+        "decay_elo": 1383.93,
+        "as_of": "2010-05-09"
+      },
+      "Queens Park Rangers": {
+        "elo": 1370.71,
+        "decay_elo": 1370.71,
+        "as_of": "2015-05-24"
+      },
+      "Reading": {
+        "elo": 1368.07,
+        "decay_elo": 1368.07,
+        "as_of": "2013-05-19"
+      },
+      "Sheffield United": {
+        "elo": 1290.26,
+        "decay_elo": 1290.26,
+        "as_of": "2024-05-19"
+      },
+      "Sheffield Weds": {
+        "elo": 1412.58,
+        "decay_elo": 1412.58,
+        "as_of": "2000-05-14"
+      },
+      "Southampton": {
+        "elo": 1277.5,
+        "decay_elo": 1277.5,
+        "as_of": "2025-05-25"
+      },
+      "Stoke": {
+        "elo": 1405.89,
+        "decay_elo": 1405.89,
+        "as_of": "2018-05-13"
+      },
+      "Sunderland": {
+        "elo": 1507.71,
+        "decay_elo": 1507.71,
+        "as_of": "2026-05-24"
+      },
+      "Swansea": {
+        "elo": 1387.94,
+        "decay_elo": 1387.94,
+        "as_of": "2018-05-13"
+      },
+      "Swindon": {
+        "elo": 1393.57,
+        "decay_elo": 1393.57,
+        "as_of": "1994-05-07"
+      },
+      "Tottenham Hotspur": {
+        "elo": 1430.5,
+        "decay_elo": 1430.5,
+        "as_of": "2026-05-24"
+      },
+      "Watford": {
+        "elo": 1310.79,
+        "decay_elo": 1310.79,
+        "as_of": "2022-05-22"
+      },
+      "West Bromwich Albion": {
+        "elo": 1371.57,
+        "decay_elo": 1371.57,
+        "as_of": "2021-05-23"
+      },
+      "West Ham United": {
+        "elo": 1459.04,
+        "decay_elo": 1459.04,
+        "as_of": "2026-05-24"
+      },
+      "Wigan": {
+        "elo": 1426.74,
+        "decay_elo": 1426.74,
+        "as_of": "2013-05-19"
+      },
+      "Wimbledon": {
+        "elo": 1374.18,
+        "decay_elo": 1374.18,
+        "as_of": "2000-05-14"
+      },
+      "Wolverhampton Wanderers": {
+        "elo": 1357.33,
+        "decay_elo": 1357.33,
+        "as_of": "2026-05-24"
+      }
+    },
+    "Serie A": {
+      "AC Milan": {
+        "elo": 1549.89,
+        "decay_elo": 1549.89,
+        "as_of": "2026-05-24"
+      },
+      "Ascoli": {
+        "elo": 1397.31,
+        "decay_elo": 1397.31,
+        "as_of": "2007-05-27"
+      },
+      "Atalanta": {
+        "elo": 1544.12,
+        "decay_elo": 1544.12,
+        "as_of": "2026-05-22"
+      },
+      "Bari": {
+        "elo": 1338.62,
+        "decay_elo": 1338.62,
+        "as_of": "2011-05-22"
+      },
+      "Benevento": {
+        "elo": 1377.11,
+        "decay_elo": 1377.11,
+        "as_of": "2021-05-23"
+      },
+      "Bologna": {
+        "elo": 1519.9,
+        "decay_elo": 1519.9,
+        "as_of": "2026-05-23"
+      },
+      "Brescia": {
+        "elo": 1336.01,
+        "decay_elo": 1336.01,
+        "as_of": "2020-08-01"
+      },
+      "Cagliari": {
+        "elo": 1466.72,
+        "decay_elo": 1466.72,
+        "as_of": "2026-05-24"
+      },
+      "Carpi": {
+        "elo": 1465.35,
+        "decay_elo": 1465.35,
+        "as_of": "2016-05-15"
+      },
+      "Catania": {
+        "elo": 1418.13,
+        "decay_elo": 1418.13,
+        "as_of": "2014-05-18"
+      },
+      "Cesena": {
+        "elo": 1339.28,
+        "decay_elo": 1339.28,
+        "as_of": "2015-05-31"
+      },
+      "Chievo Verona": {
+        "elo": 1345.58,
+        "decay_elo": 1345.58,
+        "as_of": "2019-05-25"
+      },
+      "Como": {
+        "elo": 1613.97,
+        "decay_elo": 1613.97,
+        "as_of": "2026-05-24"
+      },
+      "Cremonese": {
+        "elo": 1379.67,
+        "decay_elo": 1379.67,
+        "as_of": "2026-05-24"
+      },
+      "Crotone": {
+        "elo": 1339.62,
+        "decay_elo": 1339.62,
+        "as_of": "2021-05-22"
+      },
+      "Empoli": {
+        "elo": 1372.79,
+        "decay_elo": 1372.79,
+        "as_of": "2025-05-25"
+      },
+      "Fiorentina": {
+        "elo": 1500.44,
+        "decay_elo": 1500.44,
+        "as_of": "2026-05-22"
+      },
+      "Foggia": {
+        "elo": 1406.95,
+        "decay_elo": 1406.95,
+        "as_of": "1995-06-04"
+      },
+      "Frosinone": {
+        "elo": 1408.16,
+        "decay_elo": 1408.16,
+        "as_of": "2024-05-26"
+      },
+      "Genoa": {
+        "elo": 1450.93,
+        "decay_elo": 1450.93,
+        "as_of": "2026-05-24"
+      },
+      "Hellas Verona": {
+        "elo": 1335.04,
+        "decay_elo": 1335.04,
+        "as_of": "2026-05-24"
+      },
+      "Inter Milan": {
+        "elo": 1683.63,
+        "decay_elo": 1683.63,
+        "as_of": "2026-05-23"
+      },
+      "Juventus": {
+        "elo": 1588.33,
+        "decay_elo": 1588.33,
+        "as_of": "2026-05-24"
+      },
+      "Lazio": {
+        "elo": 1523.95,
+        "decay_elo": 1523.95,
+        "as_of": "2026-05-23"
+      },
+      "Lecce": {
+        "elo": 1443.11,
+        "decay_elo": 1443.11,
+        "as_of": "2026-05-24"
+      },
+      "Livorno": {
+        "elo": 1323.55,
+        "decay_elo": 1323.55,
+        "as_of": "2014-05-18"
+      },
+      "Messina": {
+        "elo": 1348.38,
+        "decay_elo": 1348.38,
+        "as_of": "2007-05-27"
+      },
+      "Modena": {
+        "elo": 1454.4,
+        "decay_elo": 1454.4,
+        "as_of": "2003-05-24"
+      },
+      "Monza": {
+        "elo": 1289.33,
+        "decay_elo": 1289.33,
+        "as_of": "2025-05-24"
+      },
+      "Napoli": {
+        "elo": 1602.09,
+        "decay_elo": 1602.09,
+        "as_of": "2026-05-24"
+      },
+      "Novara": {
+        "elo": 1415.1,
+        "decay_elo": 1415.1,
+        "as_of": "2012-05-13"
+      },
+      "Padova": {
+        "elo": 1345.92,
+        "decay_elo": 1345.92,
+        "as_of": "1996-05-12"
+      },
+      "Palermo": {
+        "elo": 1367.59,
+        "decay_elo": 1367.59,
+        "as_of": "2017-05-28"
+      },
+      "Parma": {
+        "elo": 1483.3,
+        "decay_elo": 1483.3,
+        "as_of": "2026-05-24"
+      },
+      "Perugia": {
+        "elo": 1480.42,
+        "decay_elo": 1480.42,
+        "as_of": "2003-05-24"
+      },
+      "Pescara": {
+        "elo": 1310.8,
+        "decay_elo": 1310.8,
+        "as_of": "2017-05-28"
+      },
+      "Piacenza": {
+        "elo": 1412.01,
+        "decay_elo": 1412.01,
+        "as_of": "2003-05-24"
+      },
+      "Pisa": {
+        "elo": 1290.32,
+        "decay_elo": 1290.32,
+        "as_of": "2026-05-23"
+      },
+      "Reggiana": {
+        "elo": 1339.08,
+        "decay_elo": 1339.08,
+        "as_of": "1997-06-01"
+      },
+      "Reggina": {
+        "elo": 1416.54,
+        "decay_elo": 1416.54,
+        "as_of": "2009-05-31"
+      },
+      "Roma": {
+        "elo": 1607.27,
+        "decay_elo": 1607.27,
+        "as_of": "2026-05-24"
+      },
+      "Salernitana": {
+        "elo": 1302.59,
+        "decay_elo": 1302.59,
+        "as_of": "2024-05-25"
+      },
+      "Sampdoria": {
+        "elo": 1321.45,
+        "decay_elo": 1321.45,
+        "as_of": "2023-06-04"
+      },
+      "Sassuolo": {
+        "elo": 1469.29,
+        "decay_elo": 1469.29,
+        "as_of": "2026-05-24"
+      },
+      "Siena": {
+        "elo": 1396.08,
+        "decay_elo": 1396.08,
+        "as_of": "2013-05-19"
+      },
+      "Spal": {
+        "elo": 1290.22,
+        "decay_elo": 1290.22,
+        "as_of": "2020-08-02"
+      },
+      "Spezia": {
+        "elo": 1390.65,
+        "decay_elo": 1390.65,
+        "as_of": "2023-06-04"
+      },
+      "Torino": {
+        "elo": 1462.04,
+        "decay_elo": 1462.04,
+        "as_of": "2026-05-24"
+      },
+      "Treviso": {
+        "elo": 1344.03,
+        "decay_elo": 1344.03,
+        "as_of": "2006-05-14"
+      },
+      "Udinese": {
+        "elo": 1486.01,
+        "decay_elo": 1486.01,
+        "as_of": "2026-05-24"
+      },
+      "Venezia": {
+        "elo": 1398.23,
+        "decay_elo": 1398.23,
+        "as_of": "2025-05-25"
+      },
+      "Vicenza": {
+        "elo": 1447.74,
+        "decay_elo": 1447.74,
+        "as_of": "2001-06-17"
+      }
+    },
+    "World Cup": {
+      "0-0": {
+        "elo": 1520.19,
+        "decay_elo": 1520.19,
+        "as_of": "2006-06-26"
+      },
+      "Africa": {
+        "elo": 1478.53,
+        "decay_elo": 1478.53,
+        "as_of": "2010-06-16"
+      },
+      "Algeria": {
+        "elo": 1490.4,
+        "decay_elo": 1490.4,
+        "as_of": "2026-07-02"
+      },
+      "Angola": {
+        "elo": 1487.67,
+        "decay_elo": 1487.67,
+        "as_of": "2006-06-21"
+      },
+      "Arabia": {
+        "elo": 1480.52,
+        "decay_elo": 1480.52,
+        "as_of": "2022-11-30"
+      },
+      "Argentina": {
+        "elo": 1565.64,
+        "decay_elo": 1565.64,
+        "as_of": "2026-07-07"
+      },
+      "Australia": {
+        "elo": 1500.68,
+        "decay_elo": 1500.68,
+        "as_of": "2026-07-03"
+      },
+      "Austria": {
+        "elo": 1490.85,
+        "decay_elo": 1490.85,
+        "as_of": "2026-07-02"
+      },
+      "Belgium": {
+        "elo": 1535.4,
+        "decay_elo": 1535.4,
+        "as_of": "2026-07-10"
+      },
+      "Bolivia": {
+        "elo": 1474.95,
+        "decay_elo": 1474.95,
+        "as_of": "1994-06-27"
+      },
+      "Bosnia and Herzegovina": {
+        "elo": 1489.59,
+        "decay_elo": 1489.59,
+        "as_of": "2026-07-01"
+      },
+      "Bosnia-Herzegovina": {
+        "elo": 1487.92,
+        "decay_elo": 1487.92,
+        "as_of": "2014-06-25"
+      },
+      "Brazil": {
+        "elo": 1521.67,
+        "decay_elo": 1521.67,
+        "as_of": "2026-07-05"
+      },
+      "Bulgaria": {
+        "elo": 1476.43,
+        "decay_elo": 1476.43,
+        "as_of": "1998-06-24"
+      },
+      "Cameroon": {
+        "elo": 1499.2,
+        "decay_elo": 1499.2,
+        "as_of": "2022-12-02"
+      },
+      "Canada": {
+        "elo": 1498.63,
+        "decay_elo": 1498.63,
+        "as_of": "2026-07-04"
+      },
+      "Cape Verde": {
+        "elo": 1490.3,
+        "decay_elo": 1490.3,
+        "as_of": "2026-07-03"
+      },
+      "Chile": {
+        "elo": 1520.7,
+        "decay_elo": 1520.7,
+        "as_of": "2014-06-28"
+      },
+      "China": {
+        "elo": 1457.09,
+        "decay_elo": 1457.09,
+        "as_of": "2002-06-13"
+      },
+      "Colombia": {
+        "elo": 1537.98,
+        "decay_elo": 1537.98,
+        "as_of": "2026-07-07"
+      },
+      "Costa Rica": {
+        "elo": 1488.05,
+        "decay_elo": 1488.05,
+        "as_of": "2022-12-01"
+      },
+      "Croatia": {
+        "elo": 1500.7,
+        "decay_elo": 1500.7,
+        "as_of": "2026-07-02"
+      },
+      "Cuba": {
+        "elo": 1497.03,
+        "decay_elo": 1497.03,
+        "as_of": "1938-06-12"
+      },
+      "Curaçao": {
+        "elo": 1471.21,
+        "decay_elo": 1471.21,
+        "as_of": "2026-06-25"
+      },
+      "Czech Republic": {
+        "elo": 1467.2,
+        "decay_elo": 1467.2,
+        "as_of": "2026-06-25"
+      },
+      "Czechoslovakia": {
+        "elo": 1521.98,
+        "decay_elo": 1521.98,
+        "as_of": "1990-07-01"
+      },
+      "DR Congo": {
+        "elo": 1490.34,
+        "decay_elo": 1490.34,
+        "as_of": "2026-07-01"
+      },
+      "Denmark": {
+        "elo": 1472.39,
+        "decay_elo": 1472.39,
+        "as_of": "2022-11-30"
+      },
+      "Dutch East Indies": {
+        "elo": 1487.32,
+        "decay_elo": 1487.32,
+        "as_of": "1938-06-05"
+      },
+      "East Germany": {
+        "elo": 1498.89,
+        "decay_elo": 1498.89,
+        "as_of": "1974-07-03"
+      },
+      "East Indies": {
+        "elo": 1486.74,
+        "decay_elo": 1486.74,
+        "as_of": "1938-06-05"
+      },
+      "Ecuador": {
+        "elo": 1487.85,
+        "decay_elo": 1487.85,
+        "as_of": "2026-06-30"
+      },
+      "Egypt": {
+        "elo": 1503.53,
+        "decay_elo": 1503.53,
+        "as_of": "2026-07-07"
+      },
+      "El Salvador": {
+        "elo": 1462.54,
+        "decay_elo": 1462.54,
+        "as_of": "1982-06-23"
+      },
+      "England": {
+        "elo": 1559.14,
+        "decay_elo": 1559.14,
+        "as_of": "2026-07-05"
+      },
+      "France": {
+        "elo": 1579.35,
+        "decay_elo": 1579.35,
+        "as_of": "2026-07-09"
+      },
+      "Germany": {
+        "elo": 1508.2,
+        "decay_elo": 1508.2,
+        "as_of": "2026-06-29"
+      },
+      "Ghana": {
+        "elo": 1489.66,
+        "decay_elo": 1489.66,
+        "as_of": "2026-07-03"
+      },
+      "Greece": {
+        "elo": 1506.66,
+        "decay_elo": 1506.66,
+        "as_of": "2014-06-29"
+      },
+      "Haiti": {
+        "elo": 1457.76,
+        "decay_elo": 1457.76,
+        "as_of": "2026-06-24"
+      },
+      "Honduras": {
+        "elo": 1450.46,
+        "decay_elo": 1450.46,
+        "as_of": "2014-06-25"
+      },
+      "Hungary": {
+        "elo": 1481.74,
+        "decay_elo": 1481.74,
+        "as_of": "1986-06-09"
+      },
+      "Iceland": {
+        "elo": 1471.95,
+        "decay_elo": 1471.95,
+        "as_of": "2018-06-26"
+      },
+      "Iran": {
+        "elo": 1503.69,
+        "decay_elo": 1503.69,
+        "as_of": "2026-06-26"
+      },
+      "Iraq": {
+        "elo": 1456.38,
+        "decay_elo": 1456.38,
+        "as_of": "2026-06-26"
+      },
+      "Ireland": {
+        "elo": 1522.12,
+        "decay_elo": 1522.12,
+        "as_of": "2002-06-16"
+      },
+      "Israel": {
+        "elo": 1487.94,
+        "decay_elo": 1487.94,
+        "as_of": "1970-06-11"
+      },
+      "Italy": {
+        "elo": 1481.02,
+        "decay_elo": 1481.02,
+        "as_of": "2014-06-24"
+      },
+      "Ivory Coast": {
+        "elo": 1499.23,
+        "decay_elo": 1499.23,
+        "as_of": "2026-06-30"
+      },
+      "Jamaica": {
+        "elo": 1488.14,
+        "decay_elo": 1488.14,
+        "as_of": "1998-06-26"
+      },
+      "Japan": {
+        "elo": 1504.29,
+        "decay_elo": 1504.29,
+        "as_of": "2026-06-29"
+      },
+      "Jordan": {
+        "elo": 1451.93,
+        "decay_elo": 1451.93,
+        "as_of": "2026-06-27"
+      },
+      "Korea": {
+        "elo": 1495.99,
+        "decay_elo": 1495.99,
+        "as_of": "2022-12-02"
+      },
+      "Kuwait": {
+        "elo": 1477.11,
+        "decay_elo": 1477.11,
+        "as_of": "1982-06-25"
+      },
+      "Mexico": {
+        "elo": 1535.28,
+        "decay_elo": 1535.28,
+        "as_of": "2026-07-05"
+      },
+      "Montenegro": {
+        "elo": 1481.26,
+        "decay_elo": 1481.26,
+        "as_of": "2006-06-11"
+      },
+      "Morocco": {
+        "elo": 1540.83,
+        "decay_elo": 1540.83,
+        "as_of": "2026-07-09"
+      },
+      "Netherlands": {
+        "elo": 1525.54,
+        "decay_elo": 1525.54,
+        "as_of": "2026-06-29"
+      },
+      "New Zealand": {
+        "elo": 1465.74,
+        "decay_elo": 1465.74,
+        "as_of": "2026-06-26"
+      },
+      "Nigeria": {
+        "elo": 1481.04,
+        "decay_elo": 1481.04,
+        "as_of": "2018-06-26"
+      },
+      "North Korea": {
+        "elo": 1456.94,
+        "decay_elo": 1456.94,
+        "as_of": "2010-06-25"
+      },
+      "Northern Ireland": {
+        "elo": 1466.5,
+        "decay_elo": 1466.5,
+        "as_of": "1986-06-12"
+      },
+      "Norway": {
+        "elo": 1549.84,
+        "decay_elo": 1549.84,
+        "as_of": "2026-07-05"
+      },
+      "Panama": {
+        "elo": 1456.42,
+        "decay_elo": 1456.42,
+        "as_of": "2026-06-27"
+      },
+      "Paraguay": {
+        "elo": 1494.52,
+        "decay_elo": 1494.52,
+        "as_of": "2026-07-04"
+      },
+      "Peru": {
+        "elo": 1489.09,
+        "decay_elo": 1489.09,
+        "as_of": "2018-06-26"
+      },
+      "Poland": {
+        "elo": 1484.37,
+        "decay_elo": 1484.37,
+        "as_of": "2022-12-04"
+      },
+      "Portugal": {
+        "elo": 1508.69,
+        "decay_elo": 1508.69,
+        "as_of": "2026-07-06"
+      },
+      "Qatar": {
+        "elo": 1470.98,
+        "decay_elo": 1470.98,
+        "as_of": "2026-06-24"
+      },
+      "Republic": {
+        "elo": 1463.23,
+        "decay_elo": 1463.23,
+        "as_of": "2006-06-22"
+      },
+      "Rica": {
+        "elo": 1480.62,
+        "decay_elo": 1480.62,
+        "as_of": "2022-12-01"
+      },
+      "Romania": {
+        "elo": 1502.8,
+        "decay_elo": 1502.8,
+        "as_of": "1998-06-30"
+      },
+      "Russia": {
+        "elo": 1513.63,
+        "decay_elo": 1513.63,
+        "as_of": "2018-07-07"
+      },
+      "Saudi Arabia": {
+        "elo": 1487.68,
+        "decay_elo": 1487.68,
+        "as_of": "2026-06-26"
+      },
+      "Scotland": {
+        "elo": 1481.03,
+        "decay_elo": 1481.03,
+        "as_of": "2026-06-24"
+      },
+      "Senegal": {
+        "elo": 1475.95,
+        "decay_elo": 1475.95,
+        "as_of": "2026-07-01"
+      },
+      "Serbia": {
+        "elo": 1471.21,
+        "decay_elo": 1471.21,
+        "as_of": "2022-12-02"
+      },
+      "Serbia and Montenegro": {
+        "elo": 1457.71,
+        "decay_elo": 1457.71,
+        "as_of": "2006-06-21"
+      },
+      "Slovakia": {
+        "elo": 1488.71,
+        "decay_elo": 1488.71,
+        "as_of": "2010-06-28"
+      },
+      "Slovenia": {
+        "elo": 1495.61,
+        "decay_elo": 1495.61,
+        "as_of": "2010-06-23"
+      },
+      "South Africa": {
+        "elo": 1484.22,
+        "decay_elo": 1484.22,
+        "as_of": "2026-06-28"
+      },
+      "South Korea": {
+        "elo": 1486.26,
+        "decay_elo": 1486.26,
+        "as_of": "2026-06-25"
+      },
+      "Spain": {
+        "elo": 1571.8,
+        "decay_elo": 1571.8,
+        "as_of": "2026-07-10"
+      },
+      "States": {
+        "elo": 1513.86,
+        "decay_elo": 1513.86,
+        "as_of": "1950-06-29"
+      },
+      "Sweden": {
+        "elo": 1491.49,
+        "decay_elo": 1491.49,
+        "as_of": "2026-06-30"
+      },
+      "Switzerland": {
+        "elo": 1538.11,
+        "decay_elo": 1538.11,
+        "as_of": "2026-07-07"
+      },
+      "Tobago": {
+        "elo": 1497.26,
+        "decay_elo": 1497.26,
+        "as_of": "2006-06-10"
+      },
+      "Togo": {
+        "elo": 1439.64,
+        "decay_elo": 1439.64,
+        "as_of": "2006-06-23"
+      },
+      "Trinidad and Tobago": {
+        "elo": 1472.24,
+        "decay_elo": 1472.24,
+        "as_of": "2006-06-20"
+      },
+      "Tunisia": {
+        "elo": 1451.92,
+        "decay_elo": 1451.92,
+        "as_of": "2026-06-25"
+      },
+      "Turkey": {
+        "elo": 1483.93,
+        "decay_elo": 1483.93,
+        "as_of": "2026-06-25"
+      },
+      "USSR": {
+        "elo": 1489.48,
+        "decay_elo": 1489.48,
+        "as_of": "1990-06-18"
+      },
+      "Ukraine": {
+        "elo": 1525.38,
+        "decay_elo": 1525.38,
+        "as_of": "2006-06-30"
+      },
+      "United Arab Emirates": {
+        "elo": 1457.55,
+        "decay_elo": 1457.55,
+        "as_of": "1990-06-19"
+      },
+      "United States": {
+        "elo": 1505.04,
+        "decay_elo": 1505.04,
+        "as_of": "2026-07-06"
+      },
+      "Uruguay": {
+        "elo": 1481.74,
+        "decay_elo": 1481.74,
+        "as_of": "2026-06-26"
+      },
+      "Uzbekistan": {
+        "elo": 1461.39,
+        "decay_elo": 1461.39,
+        "as_of": "2026-06-27"
+      },
+      "Wales": {
+        "elo": 1465.75,
+        "decay_elo": 1465.75,
+        "as_of": "2022-11-29"
+      },
+      "West Germany": {
+        "elo": 1554.85,
+        "decay_elo": 1554.85,
+        "as_of": "1990-07-08"
+      },
+      "Yugoslavia": {
+        "elo": 1518.16,
+        "decay_elo": 1518.16,
+        "as_of": "1998-06-29"
+      },
+      "Zaire": {
+        "elo": 1451.66,
+        "decay_elo": 1451.66,
+        "as_of": "1974-06-22"
+      },
+      "Zealand": {
+        "elo": 1497.26,
+        "decay_elo": 1497.26,
+        "as_of": "2010-06-15"
+      },
+      "a.e.t": {
+        "elo": 1503.28,
+        "decay_elo": 1503.28,
+        "as_of": "2022-12-05"
+      },
+      "and Montenegro": {
+        "elo": 1474.62,
+        "decay_elo": 1474.62,
+        "as_of": "2006-06-21"
+      },
+      "and Tobago": {
+        "elo": 1473.47,
+        "decay_elo": 1473.47,
+        "as_of": "2006-06-20"
+      },
+      "d'Ivoire": {
+        "elo": 1513.26,
+        "decay_elo": 1513.26,
+        "as_of": "2014-06-14"
+      }
+    }
+  }
+}
